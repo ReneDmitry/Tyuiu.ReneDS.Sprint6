@@ -24,7 +24,7 @@ namespace Tyuiu.ReneDS.Sprint6.Task6.V23.Lib
                     {
                         string word = match.Value;
 
-                        if (word.Contains(str, StringComparison.OrdinalIgnoreCase))
+                        if (word.Contains(str, StringComparison.Ordinal))
                         {
                             resStr = resStr + " " + word;
                         }

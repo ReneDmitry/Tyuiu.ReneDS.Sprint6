@@ -22,7 +22,7 @@ namespace Tyuiu.ReneDS.Sprint6.Task6.V23.Test
                 File.WriteAllText(path, text);
 
                 string res = ds.CollectTextFromFile("s", path);
-                string wait = "iKDOjtfsPmw JnYbSEpE SZSxXxQbANuka EzAqSCaJNt";
+                string wait = "iKDOjtfsPmw";
 
                 Assert.AreEqual(wait, res);
             }
